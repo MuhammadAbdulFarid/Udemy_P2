@@ -1,0 +1,9 @@
+h1 {
+  color: rgb(189, 23, 139);
+}
+
+ul {
+  list-style-type: square;
+  line-height: 1.5;
+  margin: 20px;
+}
